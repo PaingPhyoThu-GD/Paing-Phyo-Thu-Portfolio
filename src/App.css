@@ -7,16 +7,9 @@ html {
 #home,
 #about,
 #projects,
+#purpose,
+#quote,
 #techstack,
 #contact {
-  scroll-margin-top: 90px;
-}
-
-
-#home,
-#about,
-#projects,
-#techstack,
-#contact {
-  scroll-margin-top: 90px;
+  scroll-margin-top: 24px;
 }

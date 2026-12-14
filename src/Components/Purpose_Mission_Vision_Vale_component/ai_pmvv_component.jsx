@@ -14,7 +14,7 @@ function AIPMVVComponent() {
             preserveAspectRatio="none"
             viewBox="0 0 1000 160"
           >
-            <g opacity="0.35">
+            <g opacity="0.32">
               <rect x="700" y="0" width="50" height="50" fill="#00466c" />
               <rect x="750" y="0" width="50" height="50" fill="#002235" />
               <rect x="800" y="0" width="50" height="50" fill="#0d4e7a" />
@@ -356,12 +356,36 @@ function AIPMVVComponent() {
               </h2>
               <ul className={styles.valuesList}>
                 <li className={styles.valuesItem}>
+                  <span className={styles.pixelBullet} aria-hidden="true">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="0" y="0" width="6" height="6" fill="#003049" />
+                      <rect x="6" y="0" width="6" height="6" fill="#f77f00" />
+                      <rect x="0" y="6" width="6" height="6" fill="#d62828" />
+                      <rect x="6" y="6" width="6" height="6" fill="#003049" />
+                    </svg>
+                  </span>
                   Active contributor in collaborative group software projects.
                 </li>
                 <li className={styles.valuesItem}>
+                  <span className={styles.pixelBullet} aria-hidden="true">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="0" y="0" width="6" height="6" fill="#003049" />
+                      <rect x="6" y="0" width="6" height="6" fill="#f77f00" />
+                      <rect x="0" y="6" width="6" height="6" fill="#d62828" />
+                      <rect x="6" y="6" width="6" height="6" fill="#003049" />
+                    </svg>
+                  </span>
                   Flexible and eager to continuously learn and master emerging technologies.
                 </li>
                 <li className={styles.valuesItem}>
+                  <span className={styles.pixelBullet} aria-hidden="true">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                      <rect x="0" y="0" width="6" height="6" fill="#003049" />
+                      <rect x="6" y="0" width="6" height="6" fill="#f77f00" />
+                      <rect x="0" y="6" width="6" height="6" fill="#d62828" />
+                      <rect x="6" y="6" width="6" height="6" fill="#003049" />
+                    </svg>
+                  </span>
                   Strong personal commitment to job performance, reliability, and excellence.
                 </li>
               </ul>

@@ -1,0 +1,234 @@
+/* ai_quote_section.module.css */
+
+.sectionWrapper {
+  --deep-space-blue: #003049;
+  --flag-red: #d62828;
+  --vivid-tangerine: #f77f00;
+  --sunflower-gold: #fcbf49;
+  --vanilla-custard: #eae2b7;
+  --surface-cream: #fdfbf7;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 3.5rem auto;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+.quoteCard {
+  position: relative;
+  margin: 0;
+  padding: 3rem 3.5rem 2.75rem;
+  background: linear-gradient(135deg, var(--surface-cream) 0%, #ffffff 65%, rgba(234, 226, 183, 0.32) 100%);
+  border: 2px solid rgba(0, 48, 73, 0.14);
+  border-left: 8px solid var(--deep-space-blue);
+  border-radius: 14px;
+  box-shadow: 0 14px 32px rgba(0, 48, 73, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.quoteCard:hover {
+  transform: translateY(-2px);
+  border-color: rgba(247, 127, 0, 0.35);
+  box-shadow: 0 18px 38px rgba(0, 48, 73, 0.13);
+}
+
+.quoteCard::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--vivid-tangerine) 0%, var(--sunflower-gold) 55%, var(--vanilla-custard) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Polished metallic/light sheen reflection on hover */
+.quoteCard::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -75%;
+  width: 45%;
+  height: 140%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.08) 35%,
+    rgba(255, 255, 255, 0.65) 50%,
+    rgba(252, 191, 73, 0.18) 60%,
+    transparent 100%
+  );
+  transform: skewX(-22deg) translateX(0);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.quoteCard:hover::after {
+  transform: skewX(-22deg) translateX(420%);
+}
+
+/* Subtle geometric pixel accent linking PMVV mosaic & Tech Stack palette */
+.paletteBar {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pixelTile {
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  display: block;
+}
+
+.tileBlue {
+  background-color: var(--deep-space-blue);
+}
+
+.tileRed {
+  background-color: var(--flag-red);
+}
+
+.tileTangerine {
+  background-color: var(--vivid-tangerine);
+}
+
+.tileGold {
+  background-color: var(--sunflower-gold);
+}
+
+.tileCustard {
+  background-color: var(--vanilla-custard);
+}
+
+.quoteContent {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0.75rem;
+  max-width: 880px;
+  margin-top: 0.35rem;
+  z-index: 2;
+}
+
+.quoteMark {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(2.8rem, 4.5vw, 3.8rem);
+  font-weight: 800;
+  line-height: 0.8;
+  color: var(--vivid-tangerine);
+  opacity: 0.85;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.openQuote {
+  align-self: flex-start;
+  margin-top: 0.1rem;
+}
+
+.closeQuote {
+  align-self: flex-end;
+  margin-bottom: -0.35rem;
+}
+
+.quoteBlock {
+  margin: 0;
+  padding: 0.25rem 0;
+  max-width: 780px;
+}
+
+.quoteText {
+  margin: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: clamp(1.22rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  color: var(--deep-space-blue);
+}
+
+.authorRow {
+  margin-top: 1.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.authorDash {
+  width: 32px;
+  height: 3px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--vivid-tangerine), var(--sunflower-gold));
+  display: inline-block;
+}
+
+.authorName {
+  font-style: normal;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--deep-space-blue);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .quoteCard,
+  .quoteCard::after {
+    transition: none;
+  }
+
+  .quoteCard:hover {
+    transform: none;
+  }
+}
+
+@media (max-width: 680px) {
+  .sectionWrapper {
+    margin: 2.5rem auto;
+  }
+
+  .quoteCard {
+    padding: 2.75rem 1.5rem 2.25rem;
+    border-left-width: 6px;
+  }
+
+  .quoteContent {
+    gap: 0.35rem;
+  }
+
+  .quoteMark {
+    font-size: 2.25rem;
+  }
+
+  .paletteBar {
+    top: 1rem;
+    right: 1rem;
+    gap: 5px;
+  }
+
+  .pixelTile {
+    width: 8px;
+    height: 8px;
+  }
+
+  .authorName {
+    font-size: 0.9rem;
+  }
+}

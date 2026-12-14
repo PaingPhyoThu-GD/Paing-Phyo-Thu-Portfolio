@@ -10,11 +10,13 @@ const NAV_ITEMS = [
   { label: 'CONTACT', id: 'contact' }
 ]
 
-function AINavbar({ ishome, currentActive = 'HOME' }) {
+function AINavbar({ ishome, currentActive = 'HOME', hidden = false }) {
   const [activeItem, setActiveItem] = useState(currentActive)
 
   // Track active section on scroll so navbar pill moves dynamically as user scrolls
   useEffect(() => {
+    if (hidden) return undefined
+
     const handleScroll = () => {
       const scrollBuffer = 140
       const scrollPos = window.pageYOffset + scrollBuffer
@@ -33,7 +35,9 @@ function AINavbar({ ishome, currentActive = 'HOME' }) {
 
     window.addEventListener('scroll', handleScroll, { passive: true })
     return () => window.removeEventListener('scroll', handleScroll)
-  }, [])
+  }, [hidden])
+
+  if (hidden) return null
 
   const handleClick = (e, item) => {
     e.preventDefault()
@@ -94,7 +98,8 @@ function AINavbar({ ishome, currentActive = 'HOME' }) {
 
 AINavbar.propTypes = {
   ishome: PropTypes.func,
-  currentActive: PropTypes.string
+  currentActive: PropTypes.string,
+  hidden: PropTypes.bool
 }
 
 export default AINavbar

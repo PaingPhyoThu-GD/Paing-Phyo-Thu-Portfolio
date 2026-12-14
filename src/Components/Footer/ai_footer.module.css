@@ -201,7 +201,7 @@
 
 .copyrightText {
   font-size: 0.85rem;
-  color: var(--flag-red);
+  color: rgba(0, 48, 73, 0.78);
   margin: 0;
   letter-spacing: 0.01em;
 }

@@ -1,0 +1,264 @@
+/* ai_projects_about.module.css */
+
+.sectionWrapper {
+  --deep-space-blue: #003049;
+  --flag-red: #d62828;
+  --vivid-tangerine: #f77f00;
+  --sunflower-gold: #fcbf49;
+  --vanilla-custard: #eae2b7;
+  --bg-surface: #fdfbf7;
+  --text-body: #2c3e50;
+  --text-muted: #536471;
+
+  width: 100%;
+  max-width: 1200px;
+  margin: 3.5rem auto;
+  padding: 0 1.5rem;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.twoColumnLayout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+/* =========================================
+   LEFT COLUMN: PROJECTS GALLERY
+   ========================================= */
+.galleryColumn {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+}
+
+.columnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.headingGroup {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.accentBar {
+  width: 6px;
+  height: 28px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, var(--vivid-tangerine) 0%, var(--sunflower-gold) 100%);
+  flex-shrink: 0;
+}
+
+.sectionHeading {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 800;
+  color: var(--deep-space-blue);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.headerBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  background-color: rgba(234, 226, 183, 0.55);
+  border: 1px solid rgba(0, 48, 73, 0.14);
+  color: var(--deep-space-blue);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.badgeDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--vivid-tangerine);
+}
+
+.galleryFrame {
+  flex: 1;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(0, 48, 73, 0.14);
+  border-top: 4px solid var(--vivid-tangerine);
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 10px 28px rgba(0, 48, 73, 0.06);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.projectsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.95rem;
+}
+
+/* Strict Image-Only Card */
+.projectCard {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid rgba(0, 48, 73, 0.14);
+  background-color: var(--deep-space-blue);
+  box-shadow: 0 4px 12px rgba(0, 48, 73, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.projectCard:hover {
+  transform: translateY(-3px);
+  border-color: var(--vivid-tangerine);
+  box-shadow: 0 10px 22px rgba(0, 48, 73, 0.16);
+}
+
+.projectLink {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.projectImage {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+}
+
+/* =========================================
+   RIGHT COLUMN: ABOUT ME NARRATIVE
+   ========================================= */
+.aboutColumn {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  height: 100%;
+}
+
+.aboutCard {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #ffffff;
+  border: 1.5px solid rgba(0, 48, 73, 0.14);
+  border-top: 4px solid var(--vivid-tangerine);
+  border-radius: 18px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 10px 28px rgba(0, 48, 73, 0.06);
+  box-sizing: border-box;
+}
+
+.aboutHeadingRow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.15rem;
+}
+
+.aboutTitle {
+  margin: 0;
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
+  font-weight: 800;
+  color: var(--deep-space-blue);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.aboutTitleAccent {
+  color: var(--vivid-tangerine);
+}
+
+.narrativeBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.paragraph {
+  margin: 0;
+  font-size: 0.99rem;
+  line-height: 1.72;
+  color: var(--text-body);
+}
+
+.highlightTerm {
+  color: var(--deep-space-blue);
+  font-weight: 600;
+}
+
+.contactLink {
+  color: var(--deep-space-blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: var(--vivid-tangerine);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.contactLink:hover,
+.contactLink:focus-visible {
+  color: var(--vivid-tangerine);
+  text-decoration-color: var(--deep-space-blue);
+}
+
+/* =========================================
+   RESPONSIVE BREAKPOINTS
+   ========================================= */
+@media (max-width: 960px) {
+  .twoColumnLayout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .sectionWrapper {
+    margin: 2.5rem auto;
+    padding: 0 1rem;
+  }
+
+  .galleryFrame {
+    padding: 1.35rem 1.25rem;
+  }
+
+  .projectsGrid {
+    gap: 0.75rem;
+  }
+
+  .projectLink {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: pointer;
+}
+
+.projectImage {
+    aspect-ratio: 4 / 3;
+  }
+
+  .aboutCard {
+    padding: 1.35rem 1.25rem;
+  }
+
+  .paragraph {
+    font-size: 0.95rem;
+    line-height: 1.66;
+  }
+}

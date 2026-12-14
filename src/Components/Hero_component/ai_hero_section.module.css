@@ -79,6 +79,11 @@
   margin: 0 0 2.25rem 0;
 }
 
+.highlightName {
+  color: var(--deep-space-blue);
+  font-weight: 800;
+}
+
 /* Social Icon Buttons */
 .socialList {
   display: flex;
